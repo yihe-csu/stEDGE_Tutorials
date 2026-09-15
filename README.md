@@ -33,19 +33,36 @@ The documentation includes installation instructions and five tutorial notebooks
 pip install -r requirements.txt
 ```
 
-### Download data
+### Public datasets and local data setup
 
-The tutorial notebooks expect data files in a local `data/` directory. Download the datasets from the links below and place them under `data/`:
+The tutorial notebooks use publicly available spatial transcriptomics datasets described in the manuscript and Supplementary Tables 1–2. After downloading and preprocessing the corresponding datasets, place the required input files in the local `data/` directory using the structure shown below.
 
-| Tutorial | Data directory |
-|----------|---------------|
-| Tutorial 1 | `data/Mouse_embryo/` |
-| Tutorial 2 | `data/Crohn_disease/` |
-| Tutorial 3 | `data/Human_Breast_Cancer/` |
-| Tutorial 4 | `data/Mouse_Brain/` |
-| Tutorial 5 | `data/Lung/` |
+| Tutorial | Dataset | Local data directory | Public source |
+|----------|---------|----------------------|---------------|
+| Tutorial 1 | Mouse embryo Stereo-seq | `data/Mouse_embryo/` | MOSTA atlas (Chen et al., Cell 2022), CNGBdb |
+| Tutorial 2 | Crohn's disease spatial transcriptomics | `data/Crohn_disease/` | Kong et al., Nature Genetics 2025 |
+| Tutorial 3 | Human breast cancer Visium | `data/Human_Breast_Cancer/` | 10x Genomics public resources |
+| Tutorial 4 | Mouse brain Slide-seqV2 | `data/Mouse_Brain/` | Stickels et al., Nature Biotechnology 2021, Broad Institute Single-Cell Portal |
+| Tutorial 5 | Human fibrotic lung Xenium | `data/Lung/` | Markov et al., GEO: GSE303048 |
 
-Data download links will be provided upon publication.
+Public dataset sources:
+
+- **Mouse embryo (Data 1–9):** MOSTA atlas (Chen et al., Cell 2022), available from the China National GeneBank Database (CNGBdb):  
+  https://db.cngb.org/stomics/mosta/
+
+- **Crohn's disease (Data 10–11):** Human intestinal spatial transcriptomics datasets from Kong et al. (Nature Genetics 2025).
+
+- **Human breast cancer (Data 12 and Data 16):** Publicly available 10x Genomics human breast cancer spatial gene expression datasets.
+
+- **Mouse brain (Data 13–14):** Slide-seqV2 hippocampus and cerebellum datasets from Stickels et al. (Nature Biotechnology 2021), available from the Broad Institute Single-Cell Portal:  
+  https://singlecell.broadinstitute.org/single_cell/study/SCP815
+
+- **Human fibrotic lung (Data 15 and Data 17):** Xenium sections SSc_1_1_2 and SSc_1_1_1 from Markov et al., available from NCBI GEO under accession **GSE303048**.
+
+Please refer to the manuscript and Supplementary Tables 1–2 for the complete dataset descriptions and source information.
+
+> **Note:** The tutorial notebooks expect locally prepared input files under the directory structure above. Depending on the original public data format, preprocessing or file-format conversion may be required before running a tutorial.
+
 
 ### Configure paths
 

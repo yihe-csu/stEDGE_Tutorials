@@ -11,8 +11,8 @@ To ensure smooth installation and execution, we recommend installing `stEDGE` in
 Open a terminal or command prompt and clone the stEDGE repository:
 
 ```bash
-git clone https://github.com/yihe-csu/stEDGE-main.git
-cd stEDGE-main
+git clone https://github.com/yihe-csu/stEDGE.git
+cd stEDGE
 ```
 
 Install the required dependency packages:
@@ -53,8 +53,8 @@ conda activate stEDGE
 Then clone and install `stEDGE`:
 
 ```bash
-git clone https://github.com/yihe-csu/stEDGE-main.git
-cd stEDGE-main
+git clone https://github.com/yihe-csu/stEDGE.git
+cd stEDGE
 pip install -r requirements.txt
 pip install -e .
 ```
