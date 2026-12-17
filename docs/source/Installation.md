@@ -6,25 +6,19 @@
 
 To ensure smooth installation and execution, we recommend installing `stEDGE` in a clean conda environment.
 
-## 1. Installation from GitHub
+## 1. Installation from PyPI (recommended)
 
-Open a terminal or command prompt and clone the stEDGE repository:
+Create and activate a clean conda environment:
 
 ```bash
-git clone https://github.com/yihe-csu/stEDGE.git
-cd stEDGE
+conda create -n stEDGE python=3.12.5
+conda activate stEDGE
 ```
 
-Install the required dependency packages:
+Install `stEDGE` from PyPI:
 
 ```bash
-pip install -r requirements.txt
-```
-
-Install `stEDGE` from source:
-
-```bash
-pip install -e .
+pip install stEDGE
 ```
 
 You can test whether the installation was successful by running:
@@ -34,28 +28,13 @@ import stEDGE
 print(stEDGE.__version__)
 ```
 
-## 2. Anaconda environment
+## 2. Optional: Installation from GitHub
 
-For convenience, we recommend using a separate conda environment for running `stEDGE`.
-
-Create a conda environment named `stEDGE`:
-
-```bash
-conda create -n stEDGE python=3.12.5
-```
-
-Activate the environment:
-
-```bash
-conda activate stEDGE
-```
-
-Then clone and install `stEDGE`:
+For local development or access to the latest source code, clone the `stEDGE` repository and install in editable mode:
 
 ```bash
 git clone https://github.com/yihe-csu/stEDGE.git
 cd stEDGE
-pip install -r requirements.txt
 pip install -e .
 ```
 
