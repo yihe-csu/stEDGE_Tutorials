@@ -12,13 +12,19 @@ This repository contains tutorial documentation for **stEDGE**, an edge-guided f
 
 ## Tutorials
 
-The documentation includes installation instructions and five tutorial notebooks:
+The documentation includes installation instructions, five platform workflow tutorials, and three downstream spatial analysis tutorials:
 
+### Platform workflows
 - **Tutorial 1:** Mouse embryo MOSTA data — step-by-step walkthrough of the full stEDGE workflow
 - **Tutorial 2:** Crohn's disease Visium data
 - **Tutorial 3:** Human breast cancer Visium data
 - **Tutorial 4:** Mouse cerebellum Slide-seqV2 data
 - **Tutorial 5:** Human fibrotic lung Xenium data
+
+### Downstream analysis APIs
+- **Tutorial 6:** Tissue-wide interface classification, cross-boundary gene gradients, and ordered spatial transition series (`V10A14-143_A`)
+- **Tutorial 7:** Parent–branch gene program decoupling and cross-section projection (`V10A14-143_A` → `V11Y24-010_B`)
+- **Tutorial 8:** Compact focus extraction, concentric core–ring topology, and closed-ring gradients (`SSc_1_1_2`)
 
 ## Getting started
 

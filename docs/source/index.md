@@ -4,14 +4,29 @@
 
 ```{toctree}
 :maxdepth: 1
-:caption: Contents:
+:caption: Getting Started
 
 Installation
+```
+
+```{toctree}
+:maxdepth: 1
+:caption: Platform Workflows
+
 Tutorial_1_step_by_step
 Tutorial_2_Crohn
 Tutorial_3_HBC
 Tutorial_4_Cere
 Tutorial_5_Lung
+```
+
+```{toctree}
+:maxdepth: 1
+:caption: Downstream Analysis
+
+Tutorial_6_Interface_and_Transition_Analysis
+Tutorial_7_Hierarchical_Gene_Programs_and_Projection
+Tutorial_8_Focus_Core_Ring_Topology
 ```
 
 ```{image} Figures/Overview.png
